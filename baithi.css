@@ -1,0 +1,139 @@
+img {
+    border-radius: 150px;
+}
+h2 {
+    font-family: 'Times New Roman', Times, serif;
+    color: blueviolet;
+
+}
+h3 {
+    color: rgb(100, 12, 12);
+}
+p {
+    color: brown;
+}
+h1 {
+    color: red;
+}
+b {
+    color: rebeccapurple;
+}
+.cv {
+    display: flex;
+    margin: auto;
+    width: 90%;
+}
+.card {
+    display: inline-block;
+    vertical-align: middle;
+}
+.card1 {
+    display: inline-block;
+    vertical-align: middle;
+    width: 30%;
+}
+.card2 {
+    display: inline-block;
+    vertical-align: middle;
+    width: 30%;
+}
+
+.card3 {
+    display: inline-block;
+    vertical-align: middle;
+    width: 30%;
+}
+.card4 {
+    display: inline-block;
+    vertical-align: middle;
+    width: 30%;
+}
+.n1 {
+    margin: auto;
+    padding: 36px;
+    width: 700px;
+    height: 1200px;
+    background-color: beige;
+    height: 1800px;
+}
+
+.n2 {
+    margin: auto;
+    padding: 30px;
+    width: 1500px;
+    height: 1200px;
+    background-color: aliceblue;
+    height: 1800px;
+}
+.mg {
+    background-color: aquamarine;
+}
+.mg1 {
+    display: inline-block;
+    vertical-align: middle;
+    width: 20%;
+}
+.mg2 {
+    display: inline-block;
+    vertical-align: middle;
+    width: 50%;
+}
+.mg3 {
+    display: inline-block;
+    vertical-align: middle;
+    width: 20%;
+}
+.ta {
+    background-color: aquamarine;
+}
+.ta1 {
+    display: inline-block;
+    vertical-align: middle;
+    width: 20%;
+}
+.ta2 {
+    display: inline-block;
+    vertical-align: middle;
+    width: 50%;
+}
+.ta3 {
+    display: inline-block;
+    vertical-align: middle;
+    width: 20%;
+}
+.tb {
+    background-color: aquamarine;
+}
+.tb1 {
+    display: inline-block;
+    vertical-align: middle;
+    width: 20%;
+}
+.tb2 {
+    display: inline-block;
+    vertical-align: middle;
+    width: 50%;
+}
+.tb3 {
+    display: inline-block;
+    vertical-align: middle;
+    width: 20%;
+}
+.tc {
+    background-color: aquamarine;
+}
+.tc1 {
+    display: inline-block;
+    vertical-align: middle;
+    width: 20%;
+}
+.tc2 {
+    display: inline-block;
+    vertical-align: middle;
+    width: 50%;
+}
+.tc3 {
+    display: inline-block;
+    vertical-align: middle;
+    width: 20%;
+}
